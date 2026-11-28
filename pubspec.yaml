@@ -1,0 +1,55 @@
+name: focus_vault
+description: "Production-grade, 100% offline/local-first, modular Android productivity & exam-prep application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Local Database & Persistence
+  drift: ^2.24.2
+  drift_flutter: ^0.2.3
+  sqlite3_flutter_libs: ^0.5.24
+
+  # In-App YouTube Player (v11+ Native Engine)
+  youtube_player_flutter: ^11.0.0
+
+  # Storage & Filesystem
+  file_picker: ^8.1.7
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.3.4
+
+  # Background & Notifications
+  flutter_local_notifications: ^18.0.1
+
+  # Utilities & Networking
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  http: ^1.2.2
+
+  # Data Visualization & Charts
+  fl_chart: ^0.70.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.24.2
+  build_runner: ^2.4.13
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/

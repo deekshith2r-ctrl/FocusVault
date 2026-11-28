@@ -1,0 +1,877 @@
+[
+  {
+    "id": 1,
+    "quote_kn": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ! ಮುಕ್ತಿಯನು ತಳೆ, ಬ್ರಹ್ಮಾಂಡದೊಳು ಬೆರೆ.",
+    "quote_en": "O my soul, transcend all boundaries and become universal! Free yourself and merge with the cosmos.",
+    "author": "Kuvempu",
+    "source": "Aniketana"
+  },
+  {
+    "id": 2,
+    "quote_kn": "ಕಲಿಕೆ ನಿಲ್ಲದಿರಲಿ; ನಿನ್ನ ಅನ್ವೇಷಣೆಯೇ ನಿನ್ನ ನಿಜವಾದ ಗುರು.",
+    "quote_en": "Let learning never cease; your own earnest quest is your true master.",
+    "author": "Kuvempu",
+    "source": "Rasarishi Sandesha"
+  },
+  {
+    "id": 3,
+    "quote_kn": "ಜ್ಞಾನದ ಹಣತೆ ಹಚ್ಚಿ, ಅಜ್ಞಾನದ ಕತ್ತಲೆಯನ್ನು ಸರಿಸಿ ಮುನ್ನಡೆಯಿರಿ.",
+    "quote_en": "Light the lamp of true knowledge and advance by dispelling the darkness of ignorance.",
+    "author": "Kuvempu",
+    "source": "Kannada Prachethana"
+  },
+  {
+    "id": 4,
+    "quote_kn": "ಎಲ್ಲ ಮಾನವರೂ ಹುಟ್ಟಿನಿಂದ ಸಮಾನರು; ಭೇದಭಾವ ತೊರೆದು ವಿಶಾಲ ಮನಸ್ಕರಾಗಿ.",
+    "quote_en": "All human beings are equal by birth; cast aside prejudice and cultivate a universal mind.",
+    "author": "Kuvempu",
+    "source": "Vishwa Manava Sandesha"
+  },
+  {
+    "id": 5,
+    "quote_kn": "ಸಾಹಿತ್ಯ ಮತ್ತು ಅಧ್ಯಯನವು ಮಾನವನನ್ನು ಸಂಕುಚಿತತೆಯಿಂದ ವಿಶಾಲತೆಗೆ ಕರೆದೊಯ್ಯಬೇಕು.",
+    "quote_en": "Literature and rigorous study must elevate human consciousness from narrowness to boundless empathy.",
+    "author": "Kuvempu",
+    "source": "Vimarsha"
+  },
+  {
+    "id": 6,
+    "quote_kn": "ನಿನ್ನ ಆತ್ಮವಿಶ್ವಾಸವೇ ನಿನ್ನ ಅತ್ಯಂತ ದೊಡ್ಡ ಶಕ್ತಿ; ಅದನ್ನು ಯಾರೂ ಕಸಿದುಕೊಳ್ಳಲಾರರು.",
+    "quote_en": "Your self-conviction is your greatest strength; no external circumstance can ever rob you of it.",
+    "author": "Kuvempu",
+    "source": "Jeevana Dristi"
+  },
+  {
+    "id": 7,
+    "quote_kn": "ಪ್ರಕೃತಿಯೊಡನೆ ಸಂವಾದ ನಡೆಸು; ಶಾಂತ ಮನಸ್ಸಿನಲ್ಲಿಯೇ ಶ್ರೇಷ್ಠ ಆಲೋಚನೆಗಳು ಚಿಗುರುತ್ತವೆ.",
+    "quote_en": "Commune with nature; it is in stillness of mind that the most sublime thoughts take root.",
+    "author": "Kuvempu",
+    "source": "Malenadina Chitra"
+  },
+  {
+    "id": 8,
+    "quote_kn": "ಹಳೆಯ ಸಂಪ್ರದಾಯಗಳ ಸಂಕೋಲೆ ಕಳಚಿ, ಹೊಸ ವೈಚಾರಿಕ ಸೂರ್ಯನನ್ನು ಸ್ವಾಗತಿಸಿ.",
+    "quote_en": "Shatter the chains of obsolete dogma and welcome the rising sun of rational inquiry.",
+    "author": "Kuvempu",
+    "source": "Prabuddha Karnataka"
+  },
+  {
+    "id": 9,
+    "quote_kn": "ಕರ್ತವ್ಯನಿಷ್ಠೆಯೇ ಜೀವನದ ಪರಮ ತಪಸ್ಸು; ಫಲದ ಆಸೆಯಿಲ್ಲದೆ ಶ್ರಮಿಸು.",
+    "quote_en": "Unflinching devotion to duty is the highest penance in life; labor without anxiety over results.",
+    "author": "Kuvempu",
+    "source": "Karmayoga"
+  },
+  {
+    "id": 10,
+    "quote_kn": "ಸತ್ಯದ ಹಾದಿ ಕಡಿದಾದರೂ, ಅದರಲ್ಲಿ ನಡೆಯುವವನೇ ಅಮರತ್ವವನ್ನು ಪಡೆಯುತ್ತಾನೆ.",
+    "quote_en": "Though the path of truth is arduous and steep, he who walks it attains enduring legacy.",
+    "author": "Kuvempu",
+    "source": "Kavya Meemamse"
+  },
+  {
+    "id": 11,
+    "quote_kn": "ನಿನ್ನ ಕನಸುಗಳು ಬಾನಿನಷ್ಟು ಎತ್ತರವಿರಲಿ, ಹೆಜ್ಜೆಗಳು ಭೂಮಿಯ ಮೇಲೆ ದೃಢವಾಗಿರಲಿ.",
+    "quote_en": "Let your aspirations be as high as the heavens, while your footsteps remain firmly grounded.",
+    "author": "Kuvempu",
+    "source": "Yuvajana Sandesha"
+  },
+  {
+    "id": 12,
+    "quote_kn": "ಹೃದಯದಲ್ಲಿ ಕರುಣೆ, ಮಿದುಳಿನಲ್ಲಿ ತರ್ಕವಿರಲಿ — ಇದುವೇ ಪರಿಪೂರ್ಣ ವ್ಯಕ್ತಿತ್ವ.",
+    "quote_en": "Compassion in the heart, rigorous logic in the intellect — this defines complete character.",
+    "author": "Kuvempu",
+    "source": "Vishwa Manava"
+  },
+  {
+    "id": 13,
+    "quote_kn": "ಸೋಲುಗಳು ನಿನ್ನ ಪರೀಕ್ಷೆಗಳೇ ಹೊರತು, ನಿನ್ನ ಅಂತ್ಯವಲ್ಲ.",
+    "quote_en": "Failures are merely tests of your resilience, not the conclusion of your journey.",
+    "author": "Kuvempu",
+    "source": "Spoorthi Dhare"
+  },
+  {
+    "id": 14,
+    "quote_kn": "ಕಠಿಣ ಶ್ರಮವಿಲ್ಲದೆ ಸಿದ್ಧಿಸುವ ವಿಜಯಕ್ಕೆ ಯಾವ ಮೌಲ್ಯವೂ ಇರುವುದಿಲ್ಲ.",
+    "quote_en": "A victory achieved without strenuous labor carries neither lasting dignity nor substance.",
+    "author": "Kuvempu",
+    "source": "Prerana"
+  },
+  {
+    "id": 15,
+    "quote_kn": "ನಿನ್ನ ಆಂತರಿಕ ಬೆಳಕನ್ನು ಜಾಗೃತಗೊಳಿಸು, ಜಗತ್ತು ತಾನಾಗಿಯೇ ಬೆಳಗುತ್ತದೆ.",
+    "quote_en": "Awaken the inner flame of consciousness within yourself, and the outer world will be illuminated.",
+    "author": "Kuvempu",
+    "source": "Atmabodha"
+  },
+  {
+    "id": 16,
+    "quote_kn": "ಹುಲ್ಲಾಗು ಬೆಟ್ಟದಡಿ, ಮನೆಗೆ ಮಲ್ಲಿಗೆಯಾಗು, ಕಲ್ಲಾಗು ಕಷ್ಟಗಳ ಮಳೆಯ ವಿಧಿ ಸುರಿಯೆ.",
+    "quote_en": "Be like humble grass at the mountain foot, be fragrant jasmine in the home, be a rock when sorrows rain.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #1"
+  },
+  {
+    "id": 17,
+    "quote_kn": "ಬದುಕು ಜಟಕಾಬಂಡಿ, ವಿಧಿ ಅದರ ಸಾಹೇಬ, ಕುದುರೆ ನೀನ್, ಅವನು ಪೇಳ್ದಂತೆ ಪಯಣಿಗರು.",
+    "quote_en": "Life is a horse carriage, destiny is its master, you are the steed, and events are passengers as ordained.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #2"
+  },
+  {
+    "id": 18,
+    "quote_kn": "ಆಸೆಯಿರಲಿ ಆದರೆ ದುರಾಸೆಯಾಗದಿರಲಿ; ತೃಪ್ತಿಯಲ್ಲಿಯೇ ನಿಜವಾದ ಸುಖವಿದೆ.",
+    "quote_en": "Let there be noble ambition but not greed; contentment is the bedrock of genuine serenity.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #12"
+  },
+  {
+    "id": 19,
+    "quote_kn": "ಹೊಸ ಚಿಗುರು ಹಳೆ ಬೇರು ಕೂಡಿರಲು ಮರ ಸೊಬಗು; ಹೊಸ ಯುಕ್ತಿ ಹಳೆ ತತ್ವದೊಡಗೂಡೆ ಧರ್ಮ.",
+    "quote_en": "A tree thrives when new sprouts meet deep roots; dharma flourishes when modern ingenuity unites with timeless principle.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #28"
+  },
+  {
+    "id": 20,
+    "quote_kn": "ಕಾಯಕವನೆಸಗುತಿರು ಫಲವೆಂತು ಬರಲಿ ಬಿಡು, ನ್ಯಾಯದೊಳು ನಡೆವುದೆ ಪರಮ ಕರ್ತವ್ಯ.",
+    "quote_en": "Persist in diligent labor regardless of the immediate reward; walking the path of justice is the supreme duty.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #45"
+  },
+  {
+    "id": 21,
+    "quote_kn": "ತಾಳ್ಮೆಯನು ಮೀರಿದ ತಪಸ್ಸಿಲ್ಲ ಜಗದಲ್ಲಿ; ಶಾಂತಿಯನು ಕಾಯ್ದುಕೊಳು ಸಕಲ ವೇಳೆಯಲಿ.",
+    "quote_en": "There is no austerity in this world greater than patience; preserve your inner calm under every circumstance.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #63"
+  },
+  {
+    "id": 22,
+    "quote_kn": "ಕಷ್ಟಗಳು ಬಂದಾಗ ಕುಗ್ಗದಿರು ಮನವೇ, ಕಲ್ಲನ್ನು ಕುಟ್ಟಿ ಕಡೆಯದೆ ಶಿಲೆಯು ಮೂರ್ತಿಯಾಗದು.",
+    "quote_en": "Faint not when hardships descend, O mind; no stone becomes a sacred idol without the chisel's relentless blows.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #74"
+  },
+  {
+    "id": 23,
+    "quote_kn": "ಕಾಲನನು ಯಾರು ಗೆಲ್ಲಲಾರರು ತಿಳಿ, ಸಮಯವನು ಸದ್ವಿನಿಯೋಗಪಡಿಸುವುದೊಂದೇ ದಾರಿ.",
+    "quote_en": "Know that none can conquer time; our only course is to spend each precious moment with purposeful wisdom.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #89"
+  },
+  {
+    "id": 24,
+    "quote_kn": "ವಿದ್ಯೆಯು ವಿನಯವನು ನೀಡದಿದ್ದೊಡೆ ವ್ಯರ್ಥ, ಜ್ಞಾನದೊಳು ಅಹಂಕಾರ ಬೆರೆಯದಿರಲಿ.",
+    "quote_en": "Education is futile if it fails to cultivate humility; let arrogance never corrupt your store of knowledge.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #102"
+  },
+  {
+    "id": 25,
+    "quote_kn": "ತನ್ನ ತಾನು ಅರಿತವನಿಗೆ ಜಗವೆಲ್ಲ ಮಿತ್ರ; ಅಂತರಂಗದ ಶುದ್ಧಿಯೇ ಮುಕ್ತಿಯ ಹಾದಿ.",
+    "quote_en": "He who knows his own self finds friends in all creation; purity of conscience is the true road to liberation.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #115"
+  },
+  {
+    "id": 26,
+    "quote_kn": "ಸುಖ ದುಃಖಗಳೆರಡು ನದಿಯಿಕ್ಕೆಲಗಳಂತೆ; ಸಮಚಿತ್ತದಿಂದ ಸಾಗು ಜೀವನದ ದಾರಿಯಲ್ಲಿ.",
+    "quote_en": "Joy and grief are like twin banks of a river; navigate life's current with unwavering equanimity.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #134"
+  },
+  {
+    "id": 27,
+    "quote_kn": "ನುಡಿಯೊಳು ಮೃದುತ್ವ, ನಡತೆಯೊಳು ದೃಢತೆಯಿರಲಿ; ಇದು ಸತ್ಪುರುಷರ ಲಕ್ಷಣ.",
+    "quote_en": "Gentleness in speech coupled with unbending firmness in principle; this is the hallmark of noble character.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #148"
+  },
+  {
+    "id": 28,
+    "quote_kn": "ಅತಿರೇಕಗಳಿಲ್ಲದ ಸಮತೋಲನವೇ ಯೋಗ; ನಿತ್ಯ ಜೀವನದ ಕಾರ್ಯವೇ ಆರಾಧನೆ.",
+    "quote_en": "Equilibrium free from extremes is true yoga; fulfilling your daily responsibilities is supreme worship.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #162"
+  },
+  {
+    "id": 29,
+    "quote_kn": "ಗುರಿಯು ದೃಢವಾಗಿದ್ದರೆ ದಾರಿ ತಾನಾಗಿಯೇ ಸ್ಪಷ್ಟವಾಗುವುದು; ಸಂಶಯಕ್ಕೆ ಎಡೆಕೊಡದಿರು.",
+    "quote_en": "When your objective is resolute, the path inevitably clarifies; allow no room for paralyzing doubt.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #180"
+  },
+  {
+    "id": 30,
+    "quote_kn": "ಮಾಡಿದ ಕೆಲಸದಲ್ಲಿ ಶ್ರದ್ಧೆಯಿಡು; ಪ್ರತಿಫಲವು ನಿಯತಿಯಂತೆ ತಲುಪುವುದು.",
+    "quote_en": "Invest deep reverence into your present craft; rightful compensation arrives in accordance with natural law.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #195"
+  },
+  {
+    "id": 31,
+    "quote_kn": "ಮನಸ್ಸಿನ ಚಾಂಚಲ್ಯವನ್ನು ಜ್ಞಾನದಿಂದ ಕಟ್ಟು; ನಿಯಂತ್ರಿಸದ ಮನಸ್ಸು ಶತ್ರುವಾಗುವುದು.",
+    "quote_en": "Tame the fickleness of the mind through discernment; an undisciplined mind becomes your fiercest adversary.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #210"
+  },
+  {
+    "id": 32,
+    "quote_kn": "ಎಲ್ಲರಿಗೂ ಒಳಿತನ್ನು ಬಯಸು; ನಿನ್ನ ಹೃದಯದ ವಿಸ್ತಾರವೇ ನಿನ್ನ ವ್ಯಕ್ತಿತ್ವದ ಅಳತೆಗೋಲು.",
+    "quote_en": "Wish well for every living being; the expanse of your compassion is the true measure of your stature.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #231"
+  },
+  {
+    "id": 33,
+    "quote_kn": "ಸೋತಾಗ ಕುಗ್ಗಬೇಡ, ಗೆದ್ದಾಗ ಬೀಗಬೇಡ; ನಿನ್ನ ನಡತೆ ಶಾಂತ ಸರೋವರದಂತಿರಲಿ.",
+    "quote_en": "Collapse not in defeat, boast not in victory; let your demeanor remain as tranquil as an unruffled lake.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #255"
+  },
+  {
+    "id": 34,
+    "quote_kn": "ಪ್ರತಿಯೊಂದು ಮುಂಜಾನೆಯೂ ಹೊಸ ಅವಕಾಶ; ನಿನ್ನ ಗುರಿಯೆಡೆಗೆ ಮತ್ತೊಂದು ದಿಟ್ಟ ಹೆಜ್ಜೆಯಿಡು.",
+    "quote_en": "Every dawn brings a pristine opportunity; take another courageous stride toward your mission.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #280"
+  },
+  {
+    "id": 35,
+    "quote_kn": "ಅಂತರಂಗದ ದೇವನನ್ನು ಅರಿಯದೆ ಹೊರಗಿನ ಜಪ-ತಪಗಳು ನಿಷ್ಪ್ರಯೋಜಕ.",
+    "quote_en": "Without awakening the divine wisdom within, external rituals and austerities remain devoid of fruit.",
+    "author": "D. V. Gundappa",
+    "source": "Mankuthimmana Kagga #310"
+  },
+  {
+    "id": 36,
+    "quote_kn": "ಕಾಯಕವೇ ಕೈಲಾಸ — ಪ್ರಾಮಾಣಿಕ ಶ್ರಮವೇ ಮೋಕ್ಷದ ಮಹಾದ್ವಾರ.",
+    "quote_en": "Work is worship — honest and dedicated labor is the very gateway to supreme fulfillment.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 37,
+    "quote_kn": "ನುಡಿದರೆ ಮುತ್ತಿನ ಹಾರದಂತಿರಬೇಕು, ನುಡಿದರೆ ಮಾಣಿಕ್ಯದ ದೀಪ್ತಿಯಂತಿರಬೇಕು.",
+    "quote_en": "Words spoken should be like a garland of pearls, radiant like the luster of polished rubies.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 38,
+    "quote_kn": "ಜ್ಞಾನದ ಬಲದಿಂದ ಅಜ್ಞಾನದ ಕೇಡು ನೋಡಯ್ಯಾ; ಜ್ಯೋತಿಯ ಬಲದಿಂದ ಕತ್ತಲೆಯ ಕೇಡು ನೋಡಯ್ಯಾ.",
+    "quote_en": "Behold the destruction of ignorance by the power of wisdom; behold the banishing of darkness by a flaming torch.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 39,
+    "quote_kn": "ಕಳಬೇಡ, ಕೊಲಬೇಡ, ಹುಸಿಯ ನುಡಿಯಲು ಬೇಡ, ಮುನಿಯಬೇಡ, ಅನ್ಯರಿಗೆ ಅಸಹ್ಯಪಡಬೇಡ.",
+    "quote_en": "Steal not, kill not, utter no untruth, harbor no wrath, display no disdain towards others.",
+    "author": "Basavanna",
+    "source": "Sapthasheelada Vachana"
+  },
+  {
+    "id": 40,
+    "quote_kn": "ಇವನಾರವ ಇವನಾರವ ಎಂದೆನಿಸದಿರಯ್ಯ; ಇವ ನಮ್ಮವ ಇವ ನಮ್ಮವ ಎಂದೆನಿಸಯ್ಯ.",
+    "quote_en": "Let none ask 'Who is this stranger?'; rather make everyone say 'He is one of us, he belongs with us.'",
+    "author": "Basavanna",
+    "source": "Samata Vachana"
+  },
+  {
+    "id": 41,
+    "quote_kn": "ಮನದ ಕೊಳೆಯ ತೊಳೆಯದೆ ತನು ತೊಳೆದಡೇನೋ? ಅಂತರಂಗ ಶುದ್ಧವಿಲ್ಲದವಂಗೆ ಸದ್ಗತಿಯಿಲ್ಲ.",
+    "quote_en": "What avails washing the body without cleansing the stain of malice from the mind? Purity within is paramount.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 42,
+    "quote_kn": "ದೇವನೊಬ್ಬ ನಾಮ ಹಲವು; ಪರಮ ಸತ್ಯವು ಒಂದೇ, ಮಾರ್ಗಗಳು ಬೇರೆ ಬೇರೆಯಾಗಿರಬಹುದು.",
+    "quote_en": "Divinity is singular though invoked by many names; ultimate truth is one, though approaches diverge.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 43,
+    "quote_kn": "ಆಪತ್ತಿನಲ್ಲಿ ಧೈರ್ಯಗೆಡದಿರು, ಸಂಪತ್ತಿನಲ್ಲಿ ಅಹಂಕಾರ ಪಡದಿರು.",
+    "quote_en": "Lose not fortitude in the hour of adversity, nor puff with vanity in the season of prosperity.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 44,
+    "quote_kn": "ಉಳ್ಳವರು ಶಿವಾಲಯ ಮಾಡುವರು, ನಾನೇನ ಮಾಡುವೆ ಬಡವನಯ್ಯಾ? ಎನ್ನ ಕಾಲೇ ಕಂಬ, ದೇಹವೇ ದೇಗುಲ.",
+    "quote_en": "The rich build temple monuments for God; what can I, a humble seeker, build? My legs are pillars, my body the sanctum.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 45,
+    "quote_kn": "ಕೋಪವೆಂಬುದು ತನ್ನ ತಾನೇ ಸುಡುವ ಬೆಂಕಿ; ಶಾಂತತೆಯಿಂದ ಕ್ರೋಧವನ್ನು ಗೆಲ್ಲಿರಿ.",
+    "quote_en": "Anger is an ember that scorches its holder first; conquer fury with the balm of quiet composure.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 46,
+    "quote_kn": "ಬೆಟ್ಟದ ಮೇಲೊಂದು ಮನೆಯ ಮಾಡಿ ಮೃಗಂಗಳಿಗಂಜಿದಡೆಂತಯ್ಯಾ? ಕಷ್ಟಗಳ ಕಂಡು ಓಡದಿರು.",
+    "quote_en": "Having built a dwelling upon the mountain top, why dread the wild beasts? Confront challenges without retreat.",
+    "author": "Akka Mahadevi",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 47,
+    "quote_kn": "ಸಮುದ್ರದ ತೀರದಲ್ಲಿ ನಿಂತು ಅಲೆಗಳಿಗೆ ಹೆದರಿದರೆ ರತ್ನಗಳನ್ನು ಹೆಕ್ಕಲಾಗದು.",
+    "quote_en": "Standing on the ocean shore trembling before waves, one can never dive deep to gather precious gems.",
+    "author": "Allama Prabhu",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 48,
+    "quote_kn": "ಮನವೇ ಲಿಂಗ, ಭಾವವೇ ಜ್ಯೋತಿ; ಅರಿವಿನ ಬೆಳಕೇ ಮುಕ್ತಿಯ ಹಾದಿ.",
+    "quote_en": "The disciplined mind is the sanctum, sublime devotion is the flame; luminous awareness is the path to freedom.",
+    "author": "Allama Prabhu",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 49,
+    "quote_kn": "ಅರಿವೇ ಗುರು, ಆಚರಣೆಯೇ ಶಿಷ್ಯ; ಸತ್ಯದ ಹಾದಿಯಲ್ಲಿ ಹೆಜ್ಜೆಯಿಡುವುದೇ ಮೋಕ್ಷ.",
+    "quote_en": "Awareness is the preceptor, virtuous action is the disciple; walking the highway of truth is liberation.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 50,
+    "quote_kn": "ಗುಣವಿಲ್ಲದ ವಿದ್ಯೆ ವಿಷಕ್ಕೆ ಸಮಾನ; ಶೀಲವೇ ಜ್ಞಾನದ ಕಿರೀಟ.",
+    "quote_en": "Learning divorced from moral character is like poison; impeccable integrity is the true crown of intellect.",
+    "author": "Basavanna",
+    "source": "Vachana Sahitya"
+  },
+  {
+    "id": 51,
+    "quote_kn": "ಏಳಿ, ಎದ್ದೇಳಿ! ಗುರಿ ಮುಟ್ಟುವ ತನಕ ನಿಲ್ಲದಿರಿ!",
+    "quote_en": "Arise, awake, and stop not until the goal is reached!",
+    "author": "Swami Vivekananda",
+    "source": "Rousing Call to Youth"
+  },
+  {
+    "id": 52,
+    "quote_kn": "ನೀವು ನಿಮ್ಮನ್ನು ನಂಬುವವರೆಗೆ ದೇವರನ್ನು ನಂಬಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "quote_en": "You cannot believe in God until you first believe in yourself.",
+    "author": "Swami Vivekananda",
+    "source": "Lectures from Colombo to Almora"
+  },
+  {
+    "id": 53,
+    "quote_kn": "ಒಂದು ಕಲ್ಪನೆಯನ್ನು ಆಯ್ದುಕೊಳ್ಳಿ, ಅದನ್ನೇ ನಿಮ್ಮ ಜೀವನವಾಗಿಸಿ; ಅದರಲ್ಲೇ ಯೋಚಿಸಿ, ಕನಸು ಕಾಣಿ, ಜೀವಿಸಿ.",
+    "quote_en": "Take up one idea. Make that one idea your life — think of it, dream of it, live on that idea.",
+    "author": "Swami Vivekananda",
+    "source": "Raja Yoga"
+  },
+  {
+    "id": 54,
+    "quote_kn": "ಶಕ್ತಿಯೇ ಜೀವನ, ದೌರ್ಬಲ್ಯವೇ ಮರಣ; ಎಲ್ಲ ಬಗೆಯ ಭೀತಿಯನ್ನು ಕಿತ್ತೊಗೆಯಿರಿ.",
+    "quote_en": "Strength is life, weakness is death; uproot all forms of fear from your heart.",
+    "author": "Swami Vivekananda",
+    "source": "Complete Works"
+  },
+  {
+    "id": 55,
+    "quote_kn": "ಬ್ರಹ್ಮಾಂಡದ ಎಲ್ಲಾ ಶಕ್ತಿಗಳೂ ಈಗಾಗಲೇ ನಮ್ಮಲ್ಲಿಯೇ ಇವೆ; ನಾವು ಕೈಗಳನ್ನು ಕಣ್ಣ ಮೇಲೆ ಇಟ್ಟುಕೊಂಡು ಕತ್ತಲೆ ಎನ್ನುತ್ತೇವೆ.",
+    "quote_en": "All power in the universe is already ours. It is we who have put our hands over our eyes and cry that it is dark.",
+    "author": "Swami Vivekananda",
+    "source": "Inspiring Thoughts"
+  },
+  {
+    "id": 56,
+    "quote_kn": "ಕಠಿಣ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ನಿಮ್ಮನ್ನು ಪರೀಕ್ಷಿಸಿಕೊಳ್ಳಿ; ಅವೇ ನಿಮ್ಮಲ್ಲಿರುವ ಸಿಂಹವನ್ನು ಬಡಿದೆಬ್ಬಿಸುತ್ತವೆ.",
+    "quote_en": "Test yourself amidst adversity; it is pressure that awakens the sleeping lion within your soul.",
+    "author": "Swami Vivekananda",
+    "source": "Letters of Vivekananda"
+  },
+  {
+    "id": 57,
+    "quote_kn": "ದಿನಕ್ಕೆ ಒಮ್ಮೆಯಾದರೂ ನಿಮ್ಮೊಂದಿಗೆ ನೀವೇ ಮಾತನಾಡಿ, ಇಲ್ಲವಾದರೆ ಜಗತ್ತಿನ ಒಬ್ಬ ಶ್ರೇಷ್ಠ ವ್ಯಕ್ತಿಯ ಭೇಟಿಯನ್ನು ನೀವು ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ.",
+    "quote_en": "Talk to yourself at least once in a day, otherwise you may miss meeting an excellent person in this world.",
+    "author": "Swami Vivekananda",
+    "source": "Daily Wisdom"
+  },
+  {
+    "id": 58,
+    "quote_kn": "ನಿಮ್ಮನ್ನು ನೀವು ದುರ್ಬಲರೆಂದು ಭಾವಿಸುವುದೇ ಜಗತ್ತಿನ ಅತಿ ದೊಡ್ಡ ಪಾಪ.",
+    "quote_en": "The greatest sin in the world is to think of yourself as weak and helpless.",
+    "author": "Swami Vivekananda",
+    "source": "Jnana Yoga"
+  },
+  {
+    "id": 59,
+    "quote_kn": "ಪರಿಶುದ್ಧತೆ, ತಾಳ್ಮೆ ಮತ್ತು ಸತತ ಪ್ರಯತ್ನ — ಇವು ಮೂರೂ ಯಶಸ್ಸಿನ ಖಚಿತ ಅಡಿಪಾಯಗಳು.",
+    "quote_en": "Purity, patience, and unremitting perseverance are the three indispensable requisites to success.",
+    "author": "Swami Vivekananda",
+    "source": "Karma Yoga"
+  },
+  {
+    "id": 60,
+    "quote_kn": "ನಿಮ್ಮ ಅದೃಷ್ಟದ ಶಿಲ್ಪಿ ನೀವೇ; ಹಿಂದಿನ ತಪ್ಪುಗಳನ್ನು ಮರೆತು ಇಂದಿನಿಂದ ಹೊಸ ಭವಿಷ್ಯ ರೂಪಿಸಿ.",
+    "quote_en": "You are the creator of your own destiny; forget past blunders and carve a magnificent tomorrow from today.",
+    "author": "Swami Vivekananda",
+    "source": "Youth Address"
+  },
+  {
+    "id": 61,
+    "quote_kn": "ಅಸಾಧ್ಯವೆಂಬುದು ಕೇವಲ ಹೇಡಿಗಳ ನಿಘಂಟಿನಲ್ಲಿರುವ ಪದ.",
+    "quote_en": "Impossible is a word to be found only in the dictionary of cowards.",
+    "author": "Swami Vivekananda",
+    "source": "Sayings and Utterances"
+  },
+  {
+    "id": 62,
+    "quote_kn": "ಬಲಿಷ್ಠ ಮನಸ್ಸು ಮತ್ತು ಉಕ್ಕಿನ ನರಗಳುಳ್ಳ ಯುವಕರಿಂದಲೇ ದೇಶದ ಪುನರುತ್ಥಾನ ಸಾಧ್ಯ.",
+    "quote_en": "What our nation needs is young minds with muscles of iron and nerves of steel.",
+    "author": "Swami Vivekananda",
+    "source": "National Awakening"
+  },
+  {
+    "id": 63,
+    "quote_kn": "ತ್ಯಾಗ ಮತ್ತು ಸೇವೆ — ಇವೇ ಭಾರತದ ಪರಮ ಆದರ್ಶಗಳು; ಈ ಆದರ್ಶಗಳನ್ನು ಎತ್ತಿಹಿಡಿಯಿರಿ.",
+    "quote_en": "Renunciation and service — these are the twin national ideals of India; intensify them in everyday life.",
+    "author": "Swami Vivekananda",
+    "source": "Practical Vedanta"
+  },
+  {
+    "id": 64,
+    "quote_kn": "ನೀವು ಜಗತ್ತಿಗೆ ಏನನ್ನು ನೀಡುತ್ತೀರೋ, ಅದು ನೂರರಷ್ಟು ಮರಳಿ ನಿಮ್ಮ ಬಳಿಗೆ ಬರುತ್ತದೆ.",
+    "quote_en": "Whatever you give out to the world comes back to you amplified a hundredfold.",
+    "author": "Swami Vivekananda",
+    "source": "Spiritual Talks"
+  },
+  {
+    "id": 65,
+    "quote_kn": "ನಿಮ್ಮ ಮನಸ್ಸನ್ನು ಸದಾ ಉದಾತ್ತ ಮತ್ತು ಶ್ರೇಷ್ಠ ಆಲೋಚನೆಗಳಿಂದ ತುಂಬಿಸಿ.",
+    "quote_en": "Fill the mind with high thoughts and noble ideals; place them day and night before your eyes.",
+    "author": "Swami Vivekananda",
+    "source": "Self-Mastery"
+  },
+  {
+    "id": 66,
+    "quote_kn": "ಶಿಕ್ಷಣ ಪಡೆಯಿರಿ, ಸಂಘಟಿತರಾಗಿ, ಹೋರಾಡಿ — ಇದುವೇ ಸಬಲೀಕರಣದ ಮಂತ್ರ.",
+    "quote_en": "Educate, Agitate, Organize — have faith in yourselves and resolve to shatter all bondage.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Historic Address"
+  },
+  {
+    "id": 67,
+    "quote_kn": "ಬುದ್ಧಿಯ ಬೆಳವಣಿಗೆಯೇ ಮಾನವ ಅಸ್ತಿತ್ವದ ಅಂತಿಮ ಮತ್ತು ಪರಮ ಗುರಿಯಾಗಿರಬೇಕು.",
+    "quote_en": "Cultivation of mind should be the ultimate aim of human existence.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Speeches & Writings"
+  },
+  {
+    "id": 68,
+    "quote_kn": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ಕೇವಲ ದೈಹಿಕವಾಗಿ ಬದುಕಿದರೆ ಸಾಲದು, ಅವನು ಸ್ವಾಭಿಮಾನದಿಂದ ಬದುಕಬೇಕು.",
+    "quote_en": "A person should not merely survive physically; one must live with fearless self-respect.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Social Philosophy"
+  },
+  {
+    "id": 69,
+    "quote_kn": "ಸಂವಿಧಾನವು ಎಷ್ಟೇ ಒಳ್ಳೆಯದಾಗಿದ್ದರೂ, ಅದನ್ನು ಜಾರಿಗೆ ತರುವವರು ಕೆಟ್ಟವರಾದರೆ ಅದು ಕೆಟ್ಟದಾಗಿ ಪರಿಣಮಿಸುತ್ತದೆ.",
+    "quote_en": "However good a Constitution may be, if those who implement it are flawed, it will turn out to be bad.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Constituent Assembly Debates"
+  },
+  {
+    "id": 70,
+    "quote_kn": "ಸಮಾನತೆ, ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಭ್ರಾತೃತ್ವ — ಇವುಗಳನ್ನು ಕಲಿಸುವ ಧರ್ಮವೇ ನಿಜವಾದ ಧರ್ಮ.",
+    "quote_en": "I measure the progress of a community by the degree of progress which women and citizens have achieved.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Philosophy of Religion"
+  },
+  {
+    "id": 71,
+    "quote_kn": "ಕಾನೂನು ಮತ್ತು ಸುವ್ಯವಸ್ಥೆ ಸಮಾಜದ ದೇಹಕ್ಕೆ ಔಷಧಿಯಂತೆ; ನ್ಯಾಯವೇ ಅದರ ಆತ್ಮ.",
+    "quote_en": "Law and order are the medicine of the body politic; justice is its living soul.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Legal Principles"
+  },
+  {
+    "id": 72,
+    "quote_kn": "ನಿಮ್ಮ ಹಕ್ಕುಗಳನ್ನು ಯಾರೂ ತಟ್ಟೆಯಲ್ಲಿಟ್ಟು ಕೊಡುವುದಿಲ್ಲ; ಅಧ್ಯಯನ ಮತ್ತು ಸಂಘಟನೆಯ ಮೂಲಕ ಅವನ್ನು ಪಡೆಯಬೇಕು.",
+    "quote_en": "Rights are never conferred on a silver platter; they must be secured through diligent study and collective resolve.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Voice of Justice"
+  },
+  {
+    "id": 73,
+    "quote_kn": "ಜ್ಞಾನವೇ ಬಡತನ ಮತ್ತು ಅಸಮಾನತೆಯ ವಿರುದ್ಧದ ಅತ್ಯಂತ ಪ್ರಬಲ ಅಸ್ತ್ರ.",
+    "quote_en": "Knowledge is the most formidable weapon against poverty, backwardness, and social inequality.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Educational Reformation"
+  },
+  {
+    "id": 74,
+    "quote_kn": "ಸಮಾಜದಲ್ಲಿ ಬದಲಾವಣೆ ತರಬೇಕೆಂದರೆ ಮೊದಲು ನಿಮ್ಮ ಆಲೋಚನೆಗಳಲ್ಲಿ ಬದಲಾವಣೆ ತಂದುಕೊಳ್ಳಿ.",
+    "quote_en": "If you wish to bring systemic transformation to society, first revolutionize your own habits of thought.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Social Thoughts"
+  },
+  {
+    "id": 75,
+    "quote_kn": "ಇತಿಹಾಸವನ್ನು ಮರೆತವರು ಎಂದಿಗೂ ಇತಿಹಾಸವನ್ನು ಸೃಷ್ಟಿಸಲಾರರು.",
+    "quote_en": "Those who forget their history can never forge a new history.",
+    "author": "Dr. B. R. Ambedkar",
+    "source": "Historical Analysis"
+  },
+  {
+    "id": 76,
+    "quote_kn": "ಕಠಿಣ ಪರಿಶ್ರಮ ಮತ್ತು ನಿಷ್ಠೆಯೇ ಯಾವುದೇ ದೇಶ ಅಥವಾ ವ್ಯಕ್ತಿಯ ಉನ್ನತಿಯ ಅಡಿಪಾಯ.",
+    "quote_en": "Hard work and integrity form the rock-solid foundation for the progress of any nation or individual.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Memoirs of Working Life"
+  },
+  {
+    "id": 77,
+    "quote_kn": "ಸಮಯಪಾಲನೆ ಕೇವಲ ಒಂದು ಗುಣವಲ್ಲ, ಅದು ಕರ್ತವ್ಯದ ಪಾವಿತ್ರ್ಯತೆ.",
+    "quote_en": "Punctuality is not merely a virtue; it is the sacred covenant of professional duty.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Discipline in Public Life"
+  },
+  {
+    "id": 78,
+    "quote_kn": "ಯೋಜಿಸಿ ಕೆಲಸ ಮಾಡಿ, ಕೆಲಸವನ್ನು ಯೋಜನೆಯಂತೆ ಪೂರ್ಣಗೊಳಿಸಿ — ಇದುವೇ ಎಂಜಿನಿಯರಿಂಗ್ ಸೂತ್ರ.",
+    "quote_en": "Plan your work with precision, then execute your work exactly to plan — that is the engineering creed.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Technical Addresses"
+  },
+  {
+    "id": 79,
+    "quote_kn": "ಕೈಗಾರಿಕೀಕರಣಗೊಳ್ಳಿ ಅಥವಾ ನಾಶವಾಗಿ — ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಉತ್ಪಾದಕತೆಯೇ ಪ್ರಗತಿಯ ದಾರಿ.",
+    "quote_en": "Industrialize or Perish — mastery of technology and disciplined productivity pave the path to national greatness.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Planned Economy for India"
+  },
+  {
+    "id": 80,
+    "quote_kn": "ಒಂದು ಕೆಲಸವನ್ನು ಕೈಗೆತ್ತಿಕೊಂಡರೆ, ಅದನ್ನು ಜಗತ್ತಿನಲ್ಲೇ ಅತ್ಯಂತ ಪರಿಪೂರ್ಣವಾಗಿ ಮುಗಿಸಲು ಶ್ರಮಿಸಿ.",
+    "quote_en": "Whatever task you undertake, strive to execute it with a degree of perfection unmatched anywhere.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Work Ethic Principles"
+  },
+  {
+    "id": 81,
+    "quote_kn": "ದಕ್ಷತೆ ಮತ್ತು ನಿಯಮಬದ್ಧತೆ ಇಲ್ಲದ ದೇಶವು ಎಂದಿಗೂ ಮಹಾನ್ ಆಗಲಾರದು.",
+    "quote_en": "A society without institutional efficiency and rigorous self-discipline can never ascend to greatness.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Nation Building"
+  },
+  {
+    "id": 82,
+    "quote_kn": "ನಿಮ್ಮ ದಿನದ ಪ್ರತಿಯೊಂದು ನಿಮಿಷವನ್ನೂ ಪೂರ್ವನಿರ್ಧರಿತ ಗುರಿಯೊಂದಿಗೆ ಬಳಸಿ.",
+    "quote_en": "Dedicate every single minute of your working hours with premeditated purpose and focus.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Daily Routines"
+  },
+  {
+    "id": 83,
+    "quote_kn": "ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತವು ಸಮಸ್ಯೆಯನ್ನು ಬಿಡಿಸುವ ಸಾರ್ವತ್ರಿಕ ಸಾಧನಗಳು.",
+    "quote_en": "Science and mathematics are the universal tools designed to systematically dismantle complex problems.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Engineering Science"
+  },
+  {
+    "id": 84,
+    "quote_kn": "ಶ್ರೇಷ್ಠ ಎಂಜಿನಿಯರ್ ಕೇವಲ ಸೇತುವೆಗಳನ್ನು ಕಟ್ಟುವುದಿಲ್ಲ, ಸಮಾಜದ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಮಿಸುತ್ತಾನೆ.",
+    "quote_en": "A great engineer doesn't merely build physical bridges; he constructs the scaffolding of society's future.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Public Works"
+  },
+  {
+    "id": 85,
+    "quote_kn": "ವೈಜ್ಞಾನಿಕ ದೃಷ್ಟಿಕೋನ ಮತ್ತು ನಿರಂತರ ಸಂಶೋಧನೆಯೇ ಆವಿಷ್ಕಾರದ ತಾಯಿ.",
+    "quote_en": "A rigorous scientific temper and continuous experimentation are the twin parents of true innovation.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Innovation Papers"
+  },
+  {
+    "id": 86,
+    "quote_kn": "ಸೋಮಾರಿತನವು ಮೆದುಳಿನ ಶತ್ರು; ಸಕ್ರಿಯ ಕಾರ್ಯವೇ ಆರೋಗ್ಯಕರ ಬುದ್ಧಿಮತ್ತೆಗೆ ಜೀವಸೆಲೆ.",
+    "quote_en": "Lethargy is the fatal enemy of intellect; purposeful action is the lifeblood of mental acuity.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Personal Health & Work"
+  },
+  {
+    "id": 87,
+    "quote_kn": "ಗುಣಮಟ್ಟದಲ್ಲಿ ಯಾವುದೇ ರಾಜಿ ಇಲ್ಲ; ಅಂತಿಮ ಫಲಿತಾಂಶವೇ ನಿಮ್ಮ ಶ್ರಮದ ಸಾಕ್ಷಿ.",
+    "quote_en": "Never compromise on quality; the final craftsmanship stands as the unshakeable testament to your labor.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Standards of Work"
+  },
+  {
+    "id": 88,
+    "quote_kn": "ಜ್ಞಾನವನ್ನು ನಿರಂತರವಾಗಿ ನವೀಕರಿಸಿಕೊಳ್ಳದಿದ್ದರೆ ಮನುಷ್ಯನು ಹಳೆಯ ಯಂತ್ರದಂತಾಗುತ್ತಾನೆ.",
+    "quote_en": "Without continuous upgrading of knowledge, an intellect becomes like obsolete machinery.",
+    "author": "Sir M. Visvesvaraya",
+    "source": "Lifelong Learning"
+  },
+  {
+    "id": 89,
+    "quote_kn": "ಕನಸುಗಳು ನಿದ್ದೆಯಲ್ಲಿ ಕಾಣುವಂತಹುದಲ್ಲ; ನಿದ್ದೆ ಮಾಡಲು ಬಿಡದಿರುವುದೇ ನಿಜವಾದ ಕನಸು.",
+    "quote_en": "Dream is not that which you see while sleeping; it is something that does not let you sleep.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Wings of Fire"
+  },
+  {
+    "id": 90,
+    "quote_kn": "ನೀವು ಸೂರ್ಯನಂತೆ ಪ್ರಕಾಶಿಸಬೇಕಾದರೆ, ಮೊದಲು ಸೂರ್ಯನಂತೆ ಸುಡಬೇಕು.",
+    "quote_en": "If you want to shine like a sun, first burn like a sun.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Ignited Minds"
+  },
+  {
+    "id": 91,
+    "quote_kn": "ಕಷ್ಟಗಳು ಮನುಷ್ಯನಿಗೆ ಯಶಸ್ಸನ್ನು ಆನಂದಿಸಲು ಅತ್ಯಂತ ಅಗತ್ಯ.",
+    "quote_en": "Difficulties in life do not come to destroy you, but to help you realize your hidden potential and power.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Inspiring Thoughts"
+  },
+  {
+    "id": 92,
+    "quote_kn": "FAIL ಎಂದರೆ First Attempt In Learning; ಸೋಲೆಂದರೆ ಕಲಿಯುವಿಕೆಯ ಪ್ರಥಮ ಮೆಟ್ಟಿಲು.",
+    "quote_en": "FAIL means First Attempt In Learning; never stop because END means Effort Never Dies.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Address to Students"
+  },
+  {
+    "id": 93,
+    "quote_kn": "ಚಿಕ್ಕ ಗುರಿಯನ್ನು ಹೊಂದಿರುವುದೇ ಒಂದು ದೊಡ್ಡ ಅಪರಾಧ; ಮಹತ್ತ್ವಾಕಾಂಕ್ಷೆಯುಳ್ಳ ದೊಡ್ಡ ಗುರಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+    "quote_en": "Small aim is a crime; have great aim and work tirelessly to conquer it.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Guiding Souls"
+  },
+  {
+    "id": 94,
+    "quote_kn": "ನಿಮ್ಮ ಭವಿಷ್ಯವನ್ನು ನೀವು ಬದಲಾಯಿಸಲಾರಿರಿ, ಆದರೆ ನಿಮ್ಮ ಅಭ್ಯಾಸಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು; ಆ ಅಭ್ಯಾಸಗಳೇ ಭವಿಷ್ಯವನ್ನು ಬದಲಿಸುತ್ತವೆ.",
+    "quote_en": "You cannot change your future, but you can change your habits, and surely your habits will change your future.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Turning Points"
+  },
+  {
+    "id": 95,
+    "quote_kn": "ವಿಶ್ವಾಸ ಮತ್ತು ಕಠಿಣ ಪರಿಶ್ರಮ — ಇವು ವೈಫಲ್ಯವೆಂಬ ರೋಗಕ್ಕೆ ಇರುವ ಏಕೈಕ ದಿವ್ಯೌಷಧ.",
+    "quote_en": "Confidence and hard work is the best medicine to kill the disease called failure.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Motivational Lessons"
+  },
+  {
+    "id": 96,
+    "quote_kn": "ಗೆಲುವಿನ ಕ್ಷಣಕ್ಕಿಂತಲೂ ಗೆಲುವಿಗಾಗಿ ನಡೆಸುವ ಹೋರಾಟವೇ ಜೀವನಕ್ಕೆ ನಿಜವಾದ ಅರ್ಥವನ್ನು ನೀಡುತ್ತದೆ.",
+    "quote_en": "The struggle for achievement breathes richer meaning into existence than the transient victory itself.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "My Journey"
+  },
+  {
+    "id": 97,
+    "quote_kn": "ಜ್ಞಾನದ ಮೂರು ಸ್ತಂಭಗಳು: ಶಿಕ್ಷಕರು, ಪೋಷಕರು ಮತ್ತು ನಿಮ್ಮ ಸ್ವಂತ ಪರಿಶ್ರಮ.",
+    "quote_en": "Three pillars sustain enlightened knowledge: parents, devoted teachers, and your personal perseverance.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Envisioning an Empowered Nation"
+  },
+  {
+    "id": 98,
+    "quote_kn": "ನಾವೆಲ್ಲರೂ ಸಮಾನ ಪ್ರತಿಭೆಯನ್ನು ಹೊಂದಿರಲಿಕ್ಕಿಲ್ಲ, ಆದರೆ ಪ್ರತಿಭೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿಕೊಳ್ಳಲು ಸಮಾನ ಅವಕಾಶವನ್ನು ಹೊಂದಿದ್ದೇವೆ.",
+    "quote_en": "All of us do not have equal talent, but all of us have an equal opportunity to develop our talents.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Target 3 Billion"
+  },
+  {
+    "id": 99,
+    "quote_kn": "ಅಸಾಮಾನ್ಯ ಯಶಸ್ಸು ಪಡೆಯಲು ಸಾಧಾರಣ ವಿಷಯಗಳಲ್ಲಿ ಅಸಾಧಾರಣ ಶಿಸ್ತು ಬೇಕು.",
+    "quote_en": "To achieve extraordinary milestones, one needs extraordinary discipline in ordinary routines.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Principles of Excellence"
+  },
+  {
+    "id": 100,
+    "quote_kn": "ಯುವಜನತೆಯ ಕನಸುಗಳೇ ದೇಶದ ಅತ್ಯಂತ ಪ್ರಬಲ ಸಂಪನ್ಮೂಲ.",
+    "quote_en": "The ignited mind of the youth is the most powerful resource on the earth, above the earth, and under the earth.",
+    "author": "Dr. A. P. J. Abdul Kalam",
+    "source": "Ignited Minds"
+  },
+  {
+    "id": 101,
+    "quote_kn": "ಶಿಕ್ಷಣವು ಸರ್ವೋತ್ತಮ ಮಿತ್ರ; ಸುಶಿಕ್ಷಿತ ವ್ಯಕ್ತಿಯನ್ನು ಎಲ್ಲೆಡೆ ಗೌರವಿಸುತ್ತಾರೆ.",
+    "quote_en": "Education is the best friend. An educated person is honored everywhere.",
+    "author": "Chanakya",
+    "source": "Chanakya Niti"
+  },
+  {
+    "id": 102,
+    "quote_kn": "ಯಾವುದೇ ಕೆಲಸವನ್ನು ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ಮೂರು ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಿಕೊಳ್ಳಿ: ನಾನೇಕೆ ಇದನ್ನು ಮಾಡುತ್ತಿದ್ದೇನೆ? ಇದರ ಪರಿಣಾಮವೇನು? ನಾನು ಯಶಸ್ವಿಯಾಗುವೆನೆ?",
+    "quote_en": "Before you start any work, always ask: Why am I doing this? What might the results be? Will I succeed?",
+    "author": "Chanakya",
+    "source": "Arthashastra"
+  },
+  {
+    "id": 103,
+    "quote_kn": "ಸಮಯವನ್ನು ವ್ಯರ್ಥ ಮಾಡುವವನು ತನ್ನ ಭವಿಷ್ಯವನ್ನು ತಾನೇ ಬಲಿಕೊಡುತ್ತಾನೆ.",
+    "quote_en": "He who squanders fleeting moments in indolence executes the quiet sacrifice of his own destiny.",
+    "author": "Chanakya",
+    "source": "Chanakya Sutras"
+  },
+  {
+    "id": 104,
+    "quote_kn": "ಶತ್ರುವಿನ ದುರ್ಬಲತೆಯಲ್ಲ, ನಿಮ್ಮ ಕಾರ್ಯಕ್ಷಮತೆಯೇ ನಿಮ್ಮ ವಿಜಯವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+    "quote_en": "It is not the adversary's frailty but your rigorous technical competence that dictates triumph.",
+    "author": "Chanakya",
+    "source": "Rajaniti"
+  },
+  {
+    "id": 105,
+    "quote_kn": "ಜ್ಞಾನದ ಆಳ ಮತ್ತು ಆಚರಣೆಯ ನಿಖರತೆಯೇ ಅಧಿಕಾರಿಯ ನಿಜವಾದ ರಕ್ಷಾಕವಚ.",
+    "quote_en": "Depth of comprehension and precision in execution form the true armor of a public administrator.",
+    "author": "Chanakya",
+    "source": "Administrative Principles"
+  },
+  {
+    "id": 106,
+    "quote_kn": "ಶಿಸ್ತು ಎಂಬುದು ನಿಮ್ಮ ಗುರಿ ಮತ್ತು ಸಾಧನೆಯ ನಡುವಿನ ಸೇತುವೆ.",
+    "quote_en": "Discipline is the indispensable bridge spanning between clear ambition and tangible accomplishment.",
+    "author": "Jim Rohn",
+    "source": "Focus Wisdom"
+  },
+  {
+    "id": 107,
+    "quote_kn": "ನಿರಂತರ ಪರಿಷ್ಕರಣೆ (Revision) ಇಲ್ಲದ ಓದು ಮರಳಿನ ಮೇಲೆ ಬರೆದ ಅಕ್ಷರಗಳಂತೆ.",
+    "quote_en": "Reading without structured active recall and spaced revision is like engraving letters upon shifting sand.",
+    "author": "Civil Services Prep Canon",
+    "source": "UPSC Core Strategy"
+  },
+  {
+    "id": 108,
+    "quote_kn": "ಪ್ರತಿದಿನದ ಸಣ್ಣ ಸುಧಾರಣೆಗಳು ಕಾಲಾನಂತರದಲ್ಲಿ ದೈತ್ಯ ಫಲಿತಾಂಶಗಳನ್ನು ನೀಡುತ್ತವೆ.",
+    "quote_en": "Daily incremental improvements of just 1 percent compound into monumental breakthroughs over time.",
+    "author": "James Clear",
+    "source": "Atomic Habits"
+  },
+  {
+    "id": 109,
+    "quote_kn": "ಗೊಂದಲಗಳನ್ನು ದೂರವಿರಿಸಿ ಆಳವಾದ ಏಕಾಗ್ರತೆ (Deep Work) ಸಾಧಿಸುವುದೇ ಶ್ರೇಷ್ಠತೆಯ ರಹಸ್ಯ.",
+    "quote_en": "Eliminating friction and mastering distraction-free Deep Work is the superpower of modern knowledge work.",
+    "author": "Cal Newport",
+    "source": "Deep Work"
+  },
+  {
+    "id": 110,
+    "quote_kn": "ನಿಮ್ಮ ದಿನಚರಿ ನಿಮ್ಮ ಭವಿಷ್ಯವನ್ನು ಮುನ್ಸೂಚಿಸುತ್ತದೆ; ಇಂದಿನ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಪಾಲಿಸಿ.",
+    "quote_en": "Your daily routine prophesies your destiny; honor today's schedule with uncompromising discipline.",
+    "author": "FocusVault Wisdom",
+    "source": "Timetable Discipline"
+  },
+  {
+    "id": 111,
+    "quote_kn": "ನಾಳೆ ಎಂಬುದು ಆಲಸಿಗಳ ನೆಚ್ಚಿನ ದಿನ; ಕಾರ್ಯನಿಷ್ಠರು ಇಂದೇ, ಈಗಲೇ ಪ್ರಾರಂಭಿಸುತ್ತಾರೆ.",
+    "quote_en": "Tomorrow is the perpetual refuge of the hesitant; the determined initiate their task today, right now.",
+    "author": "Sarvepalli Radhakrishnan",
+    "source": "Philosophical Essays"
+  },
+  {
+    "id": 112,
+    "quote_kn": "ಪರೀಕ್ಷೆಯ ಭಯವನ್ನು ಓದಿನ ತೀವ್ರತೆಯಿಂದ ಮಾತ್ರ ಗೆಲ್ಲಲು ಸಾಧ್ಯ.",
+    "quote_en": "The specter of exam anxiety can only be dissolved through the furnace of rigorous, relentless preparation.",
+    "author": "GATE & UPSC Mentors",
+    "source": "Exam Psychology"
+  },
+  {
+    "id": 113,
+    "quote_kn": "ನಿಮ್ಮನ್ನು ನೀವು ನಿಯಂತ್ರಿಸದಿದ್ದರೆ, ಜಗತ್ತು ನಿಮ್ಮನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+    "quote_en": "If you do not proactively govern your own focus, external distractions will ruthlessly govern you.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations"
+  },
+  {
+    "id": 114,
+    "quote_kn": "ಯಶಸ್ಸು ಆಕಸ್ಮಿಕವಲ್ಲ; ಅದು ಶ್ರಮ, ಪರಿಶ್ರಮ, ಕಲಿಕೆ ಮತ್ತು ತ್ಯಾಗಗಳ ಸುದೀರ್ಘ ಫಲ.",
+    "quote_en": "Success is no accident. It is hard work, perseverance, learning, studying, and sacrifice.",
+    "author": "Pelé",
+    "source": "Sporting Mastery"
+  },
+  {
+    "id": 115,
+    "quote_kn": "ಪ್ರತಿಯೊಂದು ಪೂರ್ಣಗೊಂಡ ಪೊಮೊಡೊರೊ ಸೆಷನ್ ನಿಮ್ಮನ್ನು ನಿಮ್ಮ ಗುರಿಗೆ ಒಂದು ಹೆಜ್ಜೆ ಹತ್ತಿರ ತರುತ್ತದೆ.",
+    "quote_en": "Each focused Pomodoro completed is another concrete brick laid toward the fortress of your dream.",
+    "author": "FocusVault Engine",
+    "source": "Study Tracker Axiom"
+  },
+  {
+    "id": 116,
+    "quote_kn": "ಉತ್ತಮ ಉತ್ತರ ಬರೆಯಲು ಬೇಕಾಗಿರುವುದು ಕೇವಲ ಮಾಹಿತಿ ಅಲ್ಲ, ನಿಖರವಾದ ರಚನೆ ಮತ್ತು ವಿಶ್ಲೇಷಣೆ.",
+    "quote_en": "Exemplary answer writing requires not merely raw information, but lucid structure and nuanced analysis.",
+    "author": "UPSC CSE Toppers",
+    "source": "GS Mains Doctrine"
+  },
+  {
+    "id": 117,
+    "quote_kn": "ಕಠಿಣ ವಿಷಯಗಳನ್ನು ಎದುರಿಸಲು ಹಿಂಜರಿಯಬೇಡ; ಸವಾಲುಗಳು ನಿನ್ನ ಜ್ಞಾನದ ಮಟ್ಟವನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ.",
+    "quote_en": "Never shy away from difficult syllabus modules; confrontation with complex ideas expands your intellect.",
+    "author": "Engineering Core Wisdom",
+    "source": "Dr. AIT Academic Culture"
+  },
+  {
+    "id": 118,
+    "quote_kn": "ನಿಶ್ಯಬ್ದವಾಗಿ ಪರಿಶ್ರಮಪಡಿ, ನಿಮ್ಮ ಯಶಸ್ಸು ಜಗತ್ತಿಗೆ ಸದ್ದು ಮಾಡಲಿ.",
+    "quote_en": "Work hard in dignified silence, and let your achievements make the resounding noise.",
+    "author": "Frank Ocean",
+    "source": "Silent Hustle"
+  },
+  {
+    "id": 119,
+    "quote_kn": "ತಪ್ಪುಗಳನ್ನು ಮಾಡುವುದು ಸಾಮಾನ್ಯ, ಆದರೆ ಅವುಗಳಿಂದ ಕಲಿಯದಿರುವುದು ಅಪರಾಧ.",
+    "quote_en": "To commit errors during practice is natural; failing to dissect and learn from them is unforgivable.",
+    "author": "Test Series Doctrine",
+    "source": "Error Log Protocol"
+  },
+  {
+    "id": 120,
+    "quote_kn": "ಸತತ ಪರಿಶ್ರಮವು ಪ್ರತಿಭೆಯನ್ನೂ ಸೋಲಿಸುತ್ತದೆ — ಶಿಸ್ತಿನಿಂದ ಅಧ್ಯಯನ ಮುಂದುವರಿಸಿ.",
+    "quote_en": "Relentless consistency beats raw talent every single time when talent lacks discipline.",
+    "author": "Tim Notke",
+    "source": "Peak Performance"
+  },
+  {
+    "id": 121,
+    "quote_kn": "ಆತ್ಮವಿಶ್ವಾಸವು ಪರೀಕ್ಷೆಯ ಅರ್ಧ ಗೆಲುವು; ಅದನ್ನು ನಿಮ್ಮ ನಿರಂತರ ತಯಾರಿಯಿಂದ ಗಳಿಸಿ.",
+    "quote_en": "Serene self-confidence is half the battle won; earn it through systematic, daily preparation.",
+    "author": "Swami Vivekananda",
+    "source": "Courage in Action"
+  },
+  {
+    "id": 122,
+    "quote_kn": "ನಿಮ್ಮ ಮನಸ್ಸು ಶುದ್ಧವಾಗಿದ್ದಾಗ ಪ್ರತಿಯೊಂದು ಜ್ಞಾನದ ಕಿರಣವೂ ಅದರಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಪ್ರತಿಫಲಿಸುತ್ತದೆ.",
+    "quote_en": "When the mind is unclouded by anxiety, every ray of knowledge reflects with immaculate clarity.",
+    "author": "Basavanna",
+    "source": "Sharana Wisdom"
+  },
+  {
+    "id": 123,
+    "quote_kn": "ಬೆಟ್ಟವನ್ನು ಅಲುಗಾಡಿಸಲು ಬಯಸುವವನು ಸಣ್ಣ ಕಲ್ಲುಗಳನ್ನು ಸಾಗಿಸುವುದರಿಂದ ಪ್ರಾರಂಭಿಸುತ್ತಾನೆ.",
+    "quote_en": "The man who moves a mountain begins by carrying away small stones one by one.",
+    "author": "Confucius",
+    "source": "Ancient Wisdom"
+  },
+  {
+    "id": 124,
+    "quote_kn": "ಭಾರತದ ಆಡಳಿತ ಸೇವೆ ಕೇವಲ ಒಂದು ಉದ್ಯೋಗವಲ್ಲ, ಸಮಾಜಕ್ಕೆ ಸಮರ್ಪಿತವಾಗುವ ಮಹಾನ್ ಅವಕಾಶ.",
+    "quote_en": "The Civil Services of India is not merely an occupation, but a monumental privilege of nation-building.",
+    "author": "Sardar Vallabhbhai Patel",
+    "source": "Steel Frame of India"
+  },
+  {
+    "id": 125,
+    "quote_kn": "ಇಂದಿನ ನಿಮ್ಮ ತ್ಯಾಗವೇ ನಾಳೆಯ ನಿಮ್ಮ ಘನತೆ ಮತ್ತು ಹೆಮ್ಮೆಗೆ ಕಾರಣವಾಗುವುದು.",
+    "quote_en": "The sacrifices you embrace in solitude today will become the bedrock of your honor tomorrow.",
+    "author": "FocusVault Canon",
+    "source": "Aspirant Creed"
+  }
+]
